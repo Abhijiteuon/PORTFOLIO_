@@ -321,6 +321,7 @@ document.addEventListener('DOMContentLoaded', () => {
         hire: document.getElementById('callbackModal'),
         genospark: document.getElementById('genosparkCertModal'),
         bireena: document.getElementById('bireenaCertModal'),
+        bireenaJava: document.getElementById('bireenaJavaCertModal'),
         nptel: document.getElementById('nptelCertModal'),
         myAnatomy: document.getElementById('myAnatomyCertModal'),
         resume: document.getElementById('resumeModal')
@@ -389,6 +390,10 @@ document.addEventListener('DOMContentLoaded', () => {
     bireenaTriggers.forEach(btn => {
         if (btn) btn.addEventListener('click', () => openModal(modals.bireena));
     });
+
+    // Trigger for Bireena Java Modal
+    const bireenaJavaTrigger = document.getElementById('openBireenaJavaModalBtn');
+    if (bireenaJavaTrigger) bireenaJavaTrigger.addEventListener('click', () => openModal(modals.bireenaJava));
 
     // Triggers for NPTEL Modal
     const nptelTriggers = [
