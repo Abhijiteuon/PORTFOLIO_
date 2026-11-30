@@ -322,6 +322,7 @@ document.addEventListener('DOMContentLoaded', () => {
         genospark: document.getElementById('genosparkCertModal'),
         bireena: document.getElementById('bireenaCertModal'),
         nptel: document.getElementById('nptelCertModal'),
+        myAnatomy: document.getElementById('myAnatomyCertModal'),
         resume: document.getElementById('resumeModal')
     };
 
@@ -396,6 +397,10 @@ document.addEventListener('DOMContentLoaded', () => {
     nptelTriggers.forEach(btn => {
         if (btn) btn.addEventListener('click', () => openModal(modals.nptel));
     });
+
+    // Trigger for MyAnatomy Modal
+    const myAnatomyTrigger = document.getElementById('openMyAnatomyModalBtn');
+    if (myAnatomyTrigger) myAnatomyTrigger.addEventListener('click', () => openModal(modals.myAnatomy));
 
     // Trigger for Resume Modal
     const resumeTrigger = document.getElementById('resumeModalTrigger');
