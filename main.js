@@ -391,9 +391,14 @@ document.addEventListener('DOMContentLoaded', () => {
         if (btn) btn.addEventListener('click', () => openModal(modals.bireena));
     });
 
-    // Trigger for Bireena Java Modal
-    const bireenaJavaTrigger = document.getElementById('openBireenaJavaModalBtn');
-    if (bireenaJavaTrigger) bireenaJavaTrigger.addEventListener('click', () => openModal(modals.bireenaJava));
+    // Triggers for Bireena Java Modal
+    const bireenaJavaTriggers = [
+        document.getElementById('openBireenaJavaModalBtn'),
+        document.getElementById('openBireenaJavaModalBtn2')
+    ];
+    bireenaJavaTriggers.forEach(btn => {
+        if (btn) btn.addEventListener('click', () => openModal(modals.bireenaJava));
+    });
 
     // Triggers for NPTEL Modal
     const nptelTriggers = [
